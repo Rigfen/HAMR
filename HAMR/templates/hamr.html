@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1">
+
+    <title>HAMR Control</title>
+
+    <link rel="stylesheet" href="/static/style.css">
+    <script src="/static/hamr.js" defer></script>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>HAMR Trainer</h1>
+
+        <!-- Navigation -->
+        <nav>
+            <a href="/bluetooth">Bluetooth</a>
+            <a href="/hamr" class="active">HAMR</a>
+        </nav>
+
+        <h2>HAMR Control</h2>
+
+        <!-- Bluetooth Status -->
+        <p id="connectionStatus" class="status">
+            Checking connection...
+        </p>
+
+        <!-- Run Timer -->
+        <h1 id="timer">00:00</h1>
+
+        <!-- Start Button -->
+        <button id="startButton" class="start">
+            START
+        </button>
+
+        <!-- Stop Button -->
+        <button id="stopButton" class="stop">
+            STOP
+        </button>
+
+        <!-- Reset Button -->
+        <button id="resetButton" class="reset">
+            RESET
+        </button>
+
+        <!-- Run Status -->
+        <p id="runStatus" class="status">
+            Ready to start
+        </p>
+
+    </div>
+
+</body>
+
+</html>

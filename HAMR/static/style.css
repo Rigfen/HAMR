@@ -1,0 +1,115 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: #101827;
+    color: white;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    background: #1e293b;
+    padding: 30px;
+    border-radius: 18px;
+    width: 100%;
+    max-width: 420px;
+    text-align: center;
+}
+
+h1 {
+    color: #38bdf8;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    color: #94a3b8;
+    margin-bottom: 30px;
+}
+
+button {
+    background: #0284c7;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    padding: 16px 24px;
+    font-size: 17px;
+    font-weight: bold;
+    width: 100%;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #0369a1;
+}
+
+.status {
+    margin-top: 20px;
+    color: #94a3b8;
+}
+
+nav {
+    display: flex;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+nav a {
+    flex: 1;
+    padding: 14px;
+    background: #334155;
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+nav a.active {
+    background: #0284c7;
+}
+
+button {
+    margin-top: 10px;
+}
+
+button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.connected {
+    color: #4ade80;
+    margin: 15px 0;
+}
+
+.disconnected {
+    color: #f87171;
+    margin: 15px 0;
+}
+
+.start {
+    background: #15803d;
+}
+
+.stop {
+    background: #b91c1c;
+}
+
+.reset {
+    background: #475569;
+}
+
+#speakerList {
+    margin-top: 15px;
+}
+
+#speakerList button {
+    background: #334155;
+}

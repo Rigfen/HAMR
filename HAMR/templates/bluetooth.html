@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1">
+
+    <title>HAMR Bluetooth Setup</title>
+
+    <link rel="stylesheet" href="/static/style.css">
+    <script src="/static/bluetooth.js" defer></script>
+</head>
+
+<body>
+    <div class="container">
+
+        <h1>HAMR Trainer</h1>
+
+        <nav>
+            <a href="/bluetooth" class="active">
+                Bluetooth
+            </a>
+
+            <a href="/hamr">HAMR</a>
+        </nav>
+
+        <h2>Bluetooth Setup</h2>
+
+        <div id="connectionStatus" class="status">
+            Checking connection...
+        </div>
+
+        <button id="scanButton">
+            Scan for Speakers
+        </button>
+
+        <p id="status" class="status">
+            Ready to scan
+        </p>
+
+        <div id="speakerList"></div>
+
+    </div>
+</body>
+</html>
